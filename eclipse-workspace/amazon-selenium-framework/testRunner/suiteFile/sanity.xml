@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amezon_Sanity_Suite">
+<groups>
+    <run>
+       <include name="sanity"></include>
+</run>
+</groups>
+
+<listeners>
+  <listener class-name="com/amazon.customlisteners.MyListeners"></listener>
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.amezon.tests.RegistrationPageTest"/>
+      <class name="com.amezon.tests.SignInPageTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->	
